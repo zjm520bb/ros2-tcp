@@ -1,0 +1,1 @@
+/home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces/ament_cmake_python/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces.egg-info/dependency_links.txt

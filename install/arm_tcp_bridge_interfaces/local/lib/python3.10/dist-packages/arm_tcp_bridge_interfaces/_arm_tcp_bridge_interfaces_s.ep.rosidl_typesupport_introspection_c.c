@@ -1,0 +1,1 @@
+/home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces/rosidl_generator_py/arm_tcp_bridge_interfaces/_arm_tcp_bridge_interfaces_s.ep.rosidl_typesupport_introspection_c.c

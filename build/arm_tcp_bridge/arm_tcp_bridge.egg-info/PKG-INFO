@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: arm-tcp-bridge
+Version: 0.0.1
+Summary: ROS2 TCP bridge (\010 framed). Action on 8000, stop on 8001.
+Home-page: UNKNOWN
+Maintainer: you
+Maintainer-email: you@example.com
+License: MIT
+Platform: UNKNOWN
+
+UNKNOWN
+

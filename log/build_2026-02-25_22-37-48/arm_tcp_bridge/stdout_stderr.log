@@ -1,0 +1,26 @@
+running develop
+/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+running egg_info
+creating arm_tcp_bridge.egg-info
+writing arm_tcp_bridge.egg-info/PKG-INFO
+writing dependency_links to arm_tcp_bridge.egg-info/dependency_links.txt
+writing entry points to arm_tcp_bridge.egg-info/entry_points.txt
+writing requirements to arm_tcp_bridge.egg-info/requires.txt
+writing top-level names to arm_tcp_bridge.egg-info/top_level.txt
+writing manifest file 'arm_tcp_bridge.egg-info/SOURCES.txt'
+reading manifest file 'arm_tcp_bridge.egg-info/SOURCES.txt'
+writing manifest file 'arm_tcp_bridge.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/fishros/ros2_ws/install/arm_tcp_bridge/lib/python3.10/site-packages/arm-tcp-bridge.egg-link (link to .)
+Installing action_server script to /home/fishros/ros2_ws/install/arm_tcp_bridge/lib/arm_tcp_bridge
+
+Installed /home/fishros/ros2_ws/build/arm_tcp_bridge
+running install_data
+creating /home/fishros/ros2_ws/install/arm_tcp_bridge/share/ament_index
+creating /home/fishros/ros2_ws/install/arm_tcp_bridge/share/ament_index/resource_index
+creating /home/fishros/ros2_ws/install/arm_tcp_bridge/share/ament_index/resource_index/packages
+copying resource/arm_tcp_bridge -> /home/fishros/ros2_ws/install/arm_tcp_bridge/share/ament_index/resource_index/packages
+copying package.xml -> /home/fishros/ros2_ws/install/arm_tcp_bridge/share/arm_tcp_bridge

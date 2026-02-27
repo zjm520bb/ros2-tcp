@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from arm_tcp_bridge_interfaces/action/ExecuteCommand.action
+// generated code does not contain a copyright notice
+
+
+module arm_tcp_bridge_interfaces {
+  module action {
+    struct ExecuteCommand_Goal {
+      string command;
+    };
+    struct ExecuteCommand_Result {
+      boolean success;
+
+      string message;
+    };
+    struct ExecuteCommand_Feedback {
+      string state;
+    };
+  };
+};

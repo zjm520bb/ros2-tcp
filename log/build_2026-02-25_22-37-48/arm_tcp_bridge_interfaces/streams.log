@@ -1,0 +1,196 @@
+[0.009s] Invoking command in '/home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fishros/ros2_ws/install/arm_tcp_bridge:/opt/ros/humble /usr/bin/cmake /home/fishros/ros2_ws/src/arm_tcp_bridge_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces
+[0.222s] -- The C compiler identification is GNU 11.4.0
+[0.372s] -- The CXX compiler identification is GNU 11.4.0
+[0.383s] -- Detecting C compiler ABI info
+[0.474s] -- Detecting C compiler ABI info - done
+[0.481s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.482s] -- Detecting C compile features
+[0.483s] -- Detecting C compile features - done
+[0.487s] -- Detecting CXX compiler ABI info
+[0.580s] -- Detecting CXX compiler ABI info - done
+[0.587s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.587s] -- Detecting CXX compile features
+[0.587s] -- Detecting CXX compile features - done
+[0.593s] -- Found ament_cmake: 1.3.5 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.760s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+[0.816s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.863s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.871s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.882s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.929s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.219s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.391s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.602s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.619s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.620s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.645s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.646s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.646s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.646s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.670s] -- Found PythonExtra: .so  
+[1.728s] -- Configuring done
+[1.747s] -- Generating done
+[1.748s] -- Build files have been written to: /home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces
+[1.754s] Invoked command in '/home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fishros/ros2_ws/install/arm_tcp_bridge:/opt/ros/humble /usr/bin/cmake /home/fishros/ros2_ws/src/arm_tcp_bridge_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces
+[1.755s] Invoking command in '/home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fishros/ros2_ws/install/arm_tcp_bridge:/opt/ros/humble /usr/bin/cmake --build /home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces -- -j32 -l32
+[1.795s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.803s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.810s] [  6%] Built target ament_cmake_python_symlink_arm_tcp_bridge_interfaces
+[1.949s] running egg_info
+[1.949s] creating arm_tcp_bridge_interfaces.egg-info
+[1.949s] writing arm_tcp_bridge_interfaces.egg-info/PKG-INFO
+[1.949s] writing dependency_links to arm_tcp_bridge_interfaces.egg-info/dependency_links.txt
+[1.950s] writing top-level names to arm_tcp_bridge_interfaces.egg-info/top_level.txt
+[1.950s] writing manifest file 'arm_tcp_bridge_interfaces.egg-info/SOURCES.txt'
+[1.950s] reading manifest file 'arm_tcp_bridge_interfaces.egg-info/SOURCES.txt'
+[1.951s] writing manifest file 'arm_tcp_bridge_interfaces.egg-info/SOURCES.txt'
+[1.967s] [  6%] Built target ament_cmake_python_build_arm_tcp_bridge_interfaces_egg
+[2.052s] [  6%] Built target arm_tcp_bridge_interfaces__cpp
+[2.054s] [  9%] [32mBuilding C object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_generator_c.dir/rosidl_generator_c/arm_tcp_bridge_interfaces/action/detail/execute_command__functions.c.o[0m
+[2.062s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.062s] [ 16%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.062s] [ 19%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.181s] [ 22%] [32m[1mLinking C shared library libarm_tcp_bridge_interfaces__rosidl_generator_c.so[0m
+[2.213s] [ 22%] Built target arm_tcp_bridge_interfaces__rosidl_generator_c
+[2.222s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.223s] [ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.223s] [ 32%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.245s] [ 35%] [32mBuilding CXX object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/arm_tcp_bridge_interfaces/action/execute_command__type_support.cpp.o[0m
+[2.269s] [ 38%] [32mBuilding CXX object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/arm_tcp_bridge_interfaces/action/detail/execute_command__type_support.cpp.o[0m
+[2.296s] [ 41%] [32mBuilding CXX object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/arm_tcp_bridge_interfaces/action/detail/dds_fastrtps/execute_command__type_support.cpp.o[0m
+[2.402s] [ 45%] [32mBuilding CXX object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/arm_tcp_bridge_interfaces/action/execute_command__type_support.cpp.o[0m
+[2.441s] [ 48%] [32m[1mLinking CXX shared library libarm_tcp_bridge_interfaces__rosidl_typesupport_c.so[0m
+[2.451s] [ 51%] [32mBuilding C object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/arm_tcp_bridge_interfaces/action/detail/execute_command__type_support.c.o[0m
+[2.467s] [ 54%] [32mBuilding CXX object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/arm_tcp_bridge_interfaces/action/detail/execute_command__type_support_c.cpp.o[0m
+[2.470s] [ 54%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_c
+[2.489s] [ 58%] [32m[1mLinking C shared library libarm_tcp_bridge_interfaces__rosidl_typesupport_introspection_c.so[0m
+[2.513s] [ 58%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_c
+[2.580s] [ 61%] [32m[1mLinking CXX shared library libarm_tcp_bridge_interfaces__rosidl_typesupport_cpp.so[0m
+[2.614s] [ 61%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_cpp
+[2.648s] [ 64%] [32m[1mLinking CXX shared library libarm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[2.655s] [ 67%] [32m[1mLinking CXX shared library libarm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.693s] [ 70%] [32m[1mLinking CXX shared library libarm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.699s] [ 70%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cpp
+[2.710s] [ 70%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.745s] [ 70%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_c
+[2.767s] [ 70%] Built target arm_tcp_bridge_interfaces
+[2.792s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.208s] [ 74%] Built target arm_tcp_bridge_interfaces__py
+[3.228s] [ 77%] [32mBuilding C object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_generator_py.dir/rosidl_generator_py/arm_tcp_bridge_interfaces/action/_execute_command_s.c.o[0m
+[3.384s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/arm_tcp_bridge_interfaces/libarm_tcp_bridge_interfaces__rosidl_generator_py.so[0m
+[3.424s] [ 80%] Built target arm_tcp_bridge_interfaces__rosidl_generator_py
+[3.447s] [ 83%] [32mBuilding C object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/arm_tcp_bridge_interfaces/_arm_tcp_bridge_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.448s] [ 87%] [32mBuilding C object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/arm_tcp_bridge_interfaces/_arm_tcp_bridge_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.449s] [ 90%] [32mBuilding C object CMakeFiles/arm_tcp_bridge_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/arm_tcp_bridge_interfaces/_arm_tcp_bridge_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[3.526s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.528s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.528s] [100%] [32m[1mLinking C shared library rosidl_generator_py/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.558s] [100%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.562s] [100%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_c__pyext
+[3.562s] [100%] Built target arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.578s] Invoked command in '/home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fishros/ros2_ws/install/arm_tcp_bridge:/opt/ros/humble /usr/bin/cmake --build /home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces -- -j32 -l32
+[3.674s] Invoking command in '/home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fishros/ros2_ws/install/arm_tcp_bridge:/opt/ros/humble /usr/bin/cmake --install /home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces
+[3.682s] -- Install configuration: ""
+[3.683s] -- Execute custom install script
+[3.683s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/ament_index/resource_index/rosidl_interfaces/arm_tcp_bridge_interfaces
+[3.692s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__functions.h
+[3.701s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__struct.h
+[3.710s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__type_support.h
+[3.721s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/execute_command.h
+[3.731s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.739s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/environment/library_path.sh
+[3.749s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/environment/library_path.dsv
+[3.758s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__rosidl_typesupport_fastrtps_c.h
+[3.767s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.777s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__rosidl_typesupport_introspection_c.h
+[3.785s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.796s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__builder.hpp
+[3.805s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__struct.hpp
+[3.814s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__traits.hpp
+[3.826s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/execute_command.hpp
+[3.836s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__rosidl_typesupport_fastrtps_cpp.hpp
+[3.846s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.855s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/include/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces/action/detail/execute_command__rosidl_typesupport_introspection_cpp.hpp
+[3.864s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/environment/pythonpath.sh
+[3.872s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/environment/pythonpath.dsv
+[3.881s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces-0.0.1-py3.10.egg-info/PKG-INFO
+[3.888s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces-0.0.1-py3.10.egg-info/SOURCES.txt
+[3.896s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces-0.0.1-py3.10.egg-info/dependency_links.txt
+[3.904s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces-0.0.1-py3.10.egg-info/top_level.txt
+[3.913s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/__init__.py
+[3.923s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/_arm_tcp_bridge_interfaces_s.ep.rosidl_typesupport_c.c
+[3.932s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/_arm_tcp_bridge_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.942s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/_arm_tcp_bridge_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[3.951s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/action/__init__.py
+[3.960s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/action/_execute_command.py
+[3.969s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/action/_execute_command_s.c
+[3.978s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.987s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.994s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.002s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/libarm_tcp_bridge_interfaces__rosidl_generator_py.so
+[4.011s] -- Up-to-date symlink: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.011s] -- Up-to-date symlink: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.011s] -- Up-to-date symlink: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/arm_tcp_bridge_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.011s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/action/ExecuteCommand.idl
+[4.022s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/action/ExecuteCommand.action
+[4.029s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/ament_index/resource_index/package_run_dependencies/arm_tcp_bridge_interfaces
+[4.039s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/ament_index/resource_index/parent_prefix_path/arm_tcp_bridge_interfaces
+[4.050s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/environment/ament_prefix_path.sh
+[4.057s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/environment/ament_prefix_path.dsv
+[4.068s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/environment/path.sh
+[4.077s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/environment/path.dsv
+[4.087s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/local_setup.bash
+[4.096s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/local_setup.sh
+[4.104s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/local_setup.zsh
+[4.112s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/local_setup.dsv
+[4.121s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/package.dsv
+[4.131s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/ament_index/resource_index/packages/arm_tcp_bridge_interfaces
+[4.141s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/rosidl_cmake-extras.cmake
+[4.151s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.160s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.170s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[4.179s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[4.187s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.196s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.204s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfacesConfig.cmake
+[4.212s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfacesConfig-version.cmake
+[4.221s] -- Symlinking: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/package.xml
+[4.230s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_generator_c.so
+[4.230s] -- Set runtime path of "/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_generator_c.so" to ""
+[4.230s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_c.so
+[4.230s] -- Set runtime path of "/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[4.231s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_introspection_c.so
+[4.231s] -- Set runtime path of "/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[4.231s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_c.so
+[4.231s] -- Set runtime path of "/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_c.so" to ""
+[4.231s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[4.232s] -- Set runtime path of "/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.232s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cpp.so
+[4.232s] -- Set runtime path of "/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[4.232s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_cpp.so
+[4.232s] -- Set runtime path of "/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_typesupport_cpp.so" to ""
+[4.268s] Listing '/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces'...
+[4.268s] Compiling '/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/__init__.py'...
+[4.268s] Listing '/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/action'...
+[4.268s] Compiling '/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/action/__init__.py'...
+[4.268s] Compiling '/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/local/lib/python3.10/dist-packages/arm_tcp_bridge_interfaces/action/_execute_command.py'...
+[4.271s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_generator_py.so
+[4.271s] -- Set runtime path of "/home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/lib/libarm_tcp_bridge_interfaces__rosidl_generator_py.so" to ""
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_generator_cExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_generator_cExport-noconfig.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfaces__rosidl_typesupport_cExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_generator_cppExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfaces__rosidl_typesupport_cppExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/arm_tcp_bridge_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_generator_pyExport.cmake
+[4.272s] -- Installing: /home/fishros/ros2_ws/install/arm_tcp_bridge_interfaces/share/arm_tcp_bridge_interfaces/cmake/export_arm_tcp_bridge_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[4.275s] Invoked command in '/home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fishros/ros2_ws/install/arm_tcp_bridge:/opt/ros/humble /usr/bin/cmake --install /home/fishros/ros2_ws/build/arm_tcp_bridge_interfaces

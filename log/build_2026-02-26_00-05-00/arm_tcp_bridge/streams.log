@@ -1,0 +1,21 @@
+[0.414s] Invoking command in '/home/fishros/ros2_ws/build/arm_tcp_bridge': PYTHONPATH=/home/fishros/ros2_ws/build/arm_tcp_bridge/prefix_override:/home/fishros/ros2_ws/install/arm_tcp_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/fishros/ros2_ws/build/arm_tcp_bridge/build --no-deps install_data
+[0.564s] running develop
+[0.564s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[0.564s]   warnings.warn(
+[0.565s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[0.565s]   warnings.warn(
+[0.644s] running egg_info
+[0.644s] writing arm_tcp_bridge.egg-info/PKG-INFO
+[0.644s] writing dependency_links to arm_tcp_bridge.egg-info/dependency_links.txt
+[0.644s] writing entry points to arm_tcp_bridge.egg-info/entry_points.txt
+[0.644s] writing requirements to arm_tcp_bridge.egg-info/requires.txt
+[0.644s] writing top-level names to arm_tcp_bridge.egg-info/top_level.txt
+[0.645s] reading manifest file 'arm_tcp_bridge.egg-info/SOURCES.txt'
+[0.646s] writing manifest file 'arm_tcp_bridge.egg-info/SOURCES.txt'
+[0.646s] running build_ext
+[0.647s] Creating /home/fishros/ros2_ws/install/arm_tcp_bridge/lib/python3.10/site-packages/arm-tcp-bridge.egg-link (link to .)
+[0.647s] Installing action_server script to /home/fishros/ros2_ws/install/arm_tcp_bridge/lib/arm_tcp_bridge
+[0.647s] 
+[0.647s] Installed /home/fishros/ros2_ws/build/arm_tcp_bridge
+[0.647s] running install_data
+[0.664s] Invoked command in '/home/fishros/ros2_ws/build/arm_tcp_bridge' returned '0': PYTHONPATH=/home/fishros/ros2_ws/build/arm_tcp_bridge/prefix_override:/home/fishros/ros2_ws/install/arm_tcp_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/fishros/ros2_ws/build/arm_tcp_bridge/build --no-deps install_data

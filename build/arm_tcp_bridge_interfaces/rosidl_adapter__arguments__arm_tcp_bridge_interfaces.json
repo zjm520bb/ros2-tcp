@@ -1,0 +1,6 @@
+{
+  "package_name": "arm_tcp_bridge_interfaces",
+  "non_idl_tuples": [
+    "/home/fishros/ros2_ws/src/arm_tcp_bridge_interfaces:action/ExecuteCommand.action"
+  ]
+}
